@@ -11,7 +11,7 @@ problem goal · data structure · algorithm · time complexity · optimisation �
 | Two Pointers | _coming soon_ | 0 |
 | Sliding Window | _coming soon_ | 0 |
 | Stack | _coming soon_ | 0 |
-| Binary Search | _coming soon_ | 0 |
+| Binary Search | [Binary_Search.md](Topics/Binary_Search.md) | 1 |
 | Linked List | _coming soon_ | 0 |
 | Trees | _coming soon_ | 0 |
 | Heap / Priority Queue | _coming soon_ | 0 |
@@ -27,3 +27,4 @@ problem goal · data structure · algorithm · time complexity · optimisation �
 | # | Problem | Difficulty | Topic |
 |---|---------|-----------|-------|
 | 1 | [Two Sum](Topics/Arrays_and_Hashing.md#1-two-sum) | Easy | Arrays & Hashing |
+| 528 | [Random Pick with Weight](Topics/Binary_Search.md#528-random-pick-with-weight) | Medium | Binary Search |
